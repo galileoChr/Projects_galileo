@@ -14,7 +14,7 @@ effect survived.**
 
 | Question | Result | Tested on |
 |---|---|---|
-| Do most Asian sessions reverse? | Yes, but so does a random walk: 89.6% of days vs 87% simulated | Simulation, [runnable notebook](random_walk_baseline.ipynb) |
+| Do most Asian sessions reverse? | Yes, but so does a random walk: 89.6% of days vs 87% simulated | Simulation, [runnable notebook](../Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb) |
 | After a breakout of the Asian range, does price return to the middle first? | No. It kept going **53.9%** of the time [95% CI 51.1–56.7], **57.4%** after early-Asia breakouts | 2022–2026, held-out years |
 | Do pullbacks stop at Fibonacci levels? | No. Depths match a random walk; no clustering at 23.6–78.6% (p = 0.61) | 2022–2026, held-out years |
 | Does a mean-reversion grid bot have an edge? | 0 of 72 versions profitable after costs; best won 96.5% of baskets but needed 97.4% | 2010–2021 only |
@@ -67,7 +67,7 @@ alternating between bid and ask: a cost to traders, not an edge.</td>
 
 | File | What it is |
 |---|---|
-| [`random_walk_baseline.ipynb`](random_walk_baseline.ipynb) | Runs in Colab with no data: reproduces the 2024 reversal count on a simulated coin-flip price |
+| [`../Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb`](../Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb) | The main notebook: the whole study, plus the random-walk test, which runs in Colab with no data |
 | [`results_summary.json`](results_summary.json) | The aggregate results behind every chart (no price data) |
 | [`slides/`](slides) and [`carousel.pdf`](carousel.pdf) | The nine charts above, as images and as one PDF |
 | [`make_slides.py`](make_slides.py), [`baseline.py`](baseline.py) | Code that draws the slides and runs the simulation |
@@ -84,5 +84,5 @@ alternating between bid and ask: a cost to traders, not an edge.</td>
 - The analysis was done in a private research codebase. This folder publishes the results and a reproducible
   piece of the method.
 
-The original 2024 notebook is kept unchanged as [Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb](../Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb),
-with a short note pointing here.
+The 2024 notebook, [Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb](../Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb), has been
+rewritten as this study at the same link. The [2024 version](https://github.com/galileoChr/Projects_galileo/blob/113b003af2872e412936f513ab9593049ec72069/Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb) is kept in the repo history.

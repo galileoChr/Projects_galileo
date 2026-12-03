@@ -11,7 +11,7 @@ I'm passionate about problem-solving and enjoy building projects that challenge 
 ## 📈 Featured: XAUUSD Asian Session, Revisited
 
 I re-tested my 2024 gold trading research against a random walk, on 16 years of CME gold futures, with rules fixed
-before looking. Most patterns were noise; one small effect survived. [Read the study →](XAUUSD_Asian_Session_Revisited/README.md)
+before looking. Most patterns were noise; one small effect survived. [Open the notebook →](Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb) · [Read the write-up](XAUUSD_Asian_Session_Revisited/README.md)
 
 <p><img src="XAUUSD_Asian_Session_Revisited/slides/slide-02.png" width="30%"> <img src="XAUUSD_Asian_Session_Revisited/slides/slide-03.png" width="30%"> <img src="XAUUSD_Asian_Session_Revisited/slides/slide-04.png" width="30%"></p>
 

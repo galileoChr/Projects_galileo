@@ -287,7 +287,7 @@ def s9():
     fig = slide(9, "Read the full study", "Everything is open.")
     items = [("Write-up and charts", "github.com/galileoChr/Projects_galileo"),
              ("A notebook you can run", "the random-walk test from slide 3, no data needed"),
-             ("The 2024 notebook", "kept as it was, with a note on what changed")]
+             ("The 2024 notebook", "rewritten with these results, same link")]
     for i, (h, t) in enumerate(items):
         y = 0.7 - i * 0.11
         fig.add_artist(plt.Line2D([0.075, 0.075], [y - 0.035, y + 0.03], color=GOLD, lw=5))
