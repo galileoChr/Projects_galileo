@@ -8,6 +8,13 @@
 
 I'm passionate about problem-solving and enjoy building projects that challenge my skills and creativity. I graduated with distinction in Computer Science and have gained valuable experience through various internships and personal projects. My strong point lies in my ability to quickly learn and adapt to new technologies, as well as my determination to see projects through to completion. Currently, I'm constantly learning new technologies to broaden my understanding of software development.
 
+## 📈 Featured: XAUUSD Asian Session, Revisited
+
+I re-tested my 2024 gold trading research against a random walk, on 16 years of CME gold futures, with rules fixed
+before looking. Most patterns were noise; one small effect survived. [Open the notebook →](Advanced_No_Reversal_Days_Analysis_XAUUSD.ipynb) · [Read the write-up](XAUUSD_Asian_Session_Revisited/README.md)
+
+<p><img src="XAUUSD_Asian_Session_Revisited/slides/slide-02.png" width="30%"> <img src="XAUUSD_Asian_Session_Revisited/slides/slide-03.png" width="30%"> <img src="XAUUSD_Asian_Session_Revisited/slides/slide-04.png" width="30%"></p>
+
 ## 🌱 What I'm Learning
 
 - Computer Science fundamentals and advanced concepts
